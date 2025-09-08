@@ -1,0 +1,53 @@
+#container{ 
+    width: 1000px;
+    margin: 0 auto;
+    height: auto;
+}
+
+header{
+    width: 1000px;
+    height: 150px;
+    background-color: orange;
+
+}
+
+section{
+    width: 1000px;
+    height:350px;
+    background-color: black;
+    margin: 10px 0px;/*marigin no topo abaixo do section e margens zeradas á esquerdda e direitas*/
+
+}
+main{
+    width:1000px;
+    height: auto;
+    background-color: crimson;
+    
+   
+}
+
+aside{
+    width: 295x;
+    height: 250px;
+    background-color: indigo;
+    float: left;
+   
+}
+
+article{
+    width: 700px;
+    height: 250px;
+    background-color: greenyellow;
+    margin-bottom: 10px;
+   margin-right:5px;
+   
+    
+    
+}
+footer{
+    width: 1000px;
+    height: 250px;
+    background-color: darkblue;
+    clear:both;
+
+}

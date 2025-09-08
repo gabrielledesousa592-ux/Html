@@ -1,0 +1,22 @@
+body{
+
+    background-color:rgb(163, 104, 218);
+}/* cor da pagina*/
+
+h1{
+    text-align: center; 
+}/*Formatar o texto ao centro */
+p{
+    color: white;
+}/*Colorir texto*/
+h1{
+    color:beige;
+}/*Titulo*/
+ 
+.p2{
+    color:yellow;
+}
+
+.p3{
+    color: rgb(206, 83, 189);
+}

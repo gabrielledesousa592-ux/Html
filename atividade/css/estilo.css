@@ -1,0 +1,76 @@
+#container{
+    width: 1000px;
+    margin: 0 auto;
+    height: auto;
+}
+ 
+header{
+    width: 1000px;
+    height: 300px;
+    background-color: rgb(12, 241, 230);
+ 
+}
+ 
+section{
+    width: 1000px;
+    height:350px;
+    background-color: rgb(255, 255, 255);
+    /*marigin no topo abaixo do section e margens zeradas á esquerdda e direitas*/
+ 
+}
+main{
+    width:1000px;
+    height: 250px;
+    background-color: crimson;
+   
+   
+}
+ 
+aside{
+    width: 500px;
+    height: 250px;
+    background-color: indigo;
+    float:left ;
+   
+}
+ 
+#caixa1{
+    width: 250px;
+    height: 125px;
+    background-color: greenyellow;
+    float: left;
+
+}
+
+#caixa2{
+    width: 250px;
+    height: 125px;
+    background-color: rgb(102, 136, 50);
+    float: left;  
+}
+#caixa3{
+    width: 250px;
+    height: 125px;
+    background-color: brown;
+    float: left;  
+}
+#caixa4{
+    width: 250px;
+    height: 125px;
+    background-color: rgb(136, 50, 103);
+    float: left;  
+}
+footer{
+    width: 1000px;
+    height: 250px;
+    background-color: darkblue;
+
+}
+
+#caixadagabi{
+    width: 1000px;
+    height: 250px;
+    background-color: rgb(112, 134, 233);
+}
+
+

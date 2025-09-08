@@ -1,0 +1,16 @@
+body{
+    background-color: rgb(141, 57, 197);
+    color: white;
+}
+
+h1{
+    text-align: center;
+}
+ button{
+    width: 120px;
+    height: 50;
+    background-color: rgb(221, 218, 224);
+    color:rgb(68, 68, 65);
+    font-weight: bold;
+    border-radius: 10px;
+ }
